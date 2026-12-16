@@ -1,4 +1,4 @@
 :HL["/kinetic-agency-demo/_next/static/chunks/44xiubvixz1i3.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"IhljxKyElrc_ma9jfbtyk","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"p-51SEnWRJH335C6f-2_L","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
